@@ -1,4 +1,4 @@
-# todo
+# Wave Reader TODO
 ```
 if file empty or invalid, display help message.
 
