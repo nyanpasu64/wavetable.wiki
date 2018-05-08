@@ -3,7 +3,7 @@ Merge:
 - fft='zoh' applies muffling on input, sharpening on output.
 	- This is good, since not muffling input would break round-tripping.
 
-# Wave Reader TODO
+# TODO (Wave Reader)
 ```
 if file empty or invalid, display help message.
 
